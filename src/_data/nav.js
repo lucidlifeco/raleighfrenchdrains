@@ -26,5 +26,9 @@ export default [
     { label: "Holly Springs", url: "/holly-springs/" },
     { label: "Garner", url: "/garner/" },
     { label: "Durham", url: "/durham/" },
+    { label: "Fuquay-Varina", url: "/fuquay-varina/" },
+    { label: "Morrisville", url: "/morrisville/" },
+    { label: "Knightdale", url: "/knightdale/" },
+    { label: "Clayton", url: "/clayton/" },
   ]},
 ];
