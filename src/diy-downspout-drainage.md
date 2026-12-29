@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: "DIY Downspout Drainage vs. Hiring a Pro in Raleigh"
-description: "Which downspout fixes you can do this weekend, when burying a line gets hard, and what pros charge. Then call a local drainage pro for a free estimate."
+title: "Downspout Drainage Solutions: DIY Fixes vs. When to Call a Pro"
+description: "Extensions, splash blocks, buried lines and pop-up emitters: what each costs, how long it takes, and the signs your downspouts need a pro."
 permalink: /diy-downspout-drainage/
 faq:
   - q: "How far should a downspout drain from the house?"

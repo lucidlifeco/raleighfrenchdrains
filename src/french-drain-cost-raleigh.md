@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: "French Drain Cost in Raleigh, NC (2026 Prices)"
-description: "French drains in Raleigh cost $20-$50 per foot installed. See typical projects and costs by drain type, then call a local pro for a free estimate."
+title: "French Drain Cost in Raleigh: $20–$50 per Foot, Real Project Prices"
+description: "What French drains cost in Raleigh by length, plus how swales, catch basins and dry wells compare. Call a local drainage pro for a free estimate."
 permalink: /french-drain-cost-raleigh/
 jsonld: >-
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
