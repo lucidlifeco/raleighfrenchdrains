@@ -5,6 +5,8 @@ description: "How a French drain works, when it's the right fix for a wet Raleig
 permalink: /french-drain-installation/
 service: "French drain installation"
 faq:
+  - q: "What is a French drain?"
+    a: "A French drain is a trench lined with filter fabric, filled with gravel, and laid with a perforated pipe. Water in soggy ground seeps into the gravel, enters the pipe, and flows downhill to an outlet away from the house."
   - q: "How deep is a French drain?"
     a: "Exterior French drains are usually about 2 to 3 feet deep, dug with a steady downhill slope from the wet area to the outlet."
   - q: "Where does the water from a French drain go?"
@@ -21,12 +23,14 @@ faq:
 
 A French drain is a trench lined with filter fabric, filled with gravel, and laid with a perforated pipe. Water in the soggy ground seeps into the gravel, enters the pipe, and flows downhill to an outlet away from your house and the problem area.
 
+{% figure "french-drain-cross-section.svg", "Cross-section of a French drain: filter fabric, washed gravel and a perforated pipe in a trench, with water seeping in from wet clay", "Water seeps into the gravel, enters the pipe and flows to an outlet." %}
+
 <p class="top-cta">Wondering if a French drain fits your yard? Ask a local pro.</p>
 <p><a class="call-btn big" href="tel:{{ site.phoneHref }}">Call now · {{ site.phone }}</a></p>
 
-{% figure "muddy-drainage-trench.webp", "A shovel lifting muddy water out of a waterlogged drainage trench", "Wet clay holds water. A French drain gives it a path out.", 1100, 733 %}
-
 It's the most common fix for a Raleigh yard that stays wet after rain, and one of the most misunderstood. Here's what to know before you get quotes.
+
+{% figure "muddy-drainage-trench.webp", "A shovel lifting muddy water out of a waterlogged drainage trench", "Wet clay holds water. A French drain gives it a path out.", 1100, 733 %}
 
 ## When a French drain is the right fix
 
@@ -43,8 +47,6 @@ It's the most common fix for a Raleigh yard that stays wet after rain, and one o
 - **No low spot to drain to.** A [dry well](/dry-wells/) can hold the water and let it soak in.
 
 Many yards need a combination. A good drainage pro walks the property in the rain, or right after it, before recommending anything.
-
-{% figure "french-drain-cross-section.svg", "Cross-section of a French drain: filter fabric, washed gravel and a perforated pipe in a trench, with water seeping in from wet clay", "Water seeps into the gravel, enters the pipe and flows to an outlet." %}
 
 ## How installation works
 

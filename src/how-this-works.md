@@ -15,7 +15,7 @@ permalink: /how-this-works/
 
 **4. Decide.** Whether you hire them is entirely up to you. No obligation.
 
-{% figure "french-drain-cross-section.svg", "Cross-section of a French drain: a fabric-lined gravel trench with a perforated pipe at the bottom", "French drains are one of several fixes a local pro may recommend." %}
+Want to see how a French drain actually works? [Here's the cross-section and how it's built](/french-drain-installation/).
 
 ## Good to know
 
